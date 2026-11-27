@@ -1,0 +1,14 @@
+# File: .gitignore
+# Author: Nipuna Lakruwan
+# Date: 2026-11-28
+# Action: Added (new file; previously none)
+# Description: Standard Git ignore rules for Node, Vite, TypeScript, and macOS artifacts.
+
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.env
+.env.*
+coverage
